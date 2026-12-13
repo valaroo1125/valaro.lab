@@ -51,7 +51,7 @@ const translations = {
     servicesButton: "CE FACEM PENTRU TINE",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "[ONEST, CLAR ȘI FĂCUT CU GRIJĂ]",
+      titleHighlight1: "ONEST, CLAR ȘI FĂCUT CU GRIJĂ",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "Ne propunem rezultate clare și pași măsurabili, ca tu să știi mereu unde ești și încotro mergem. De aceea începem mereu prin a înțelege afacerea ta, și abia apoi creăm campaniile.",
@@ -181,7 +181,7 @@ const translations = {
     servicesButton: "What We Do For You",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "[HONEST, CLEAR AND DONE WITH CARE]",
+      titleHighlight1: "HONEST, CLEAR AND DONE WITH CARE",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "We aim for clear results and measurable steps, so you always know where you stand and where we are heading. That is why we always start by understanding your business, and only then create the campaigns.",
@@ -311,7 +311,7 @@ const translations = {
     servicesButton: "Ce Que Nous Faisons Pour Vous",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "[HONNÊTE, CLAIR ET FAIT AVEC SOIN]",
+      titleHighlight1: "HONNÊTE, CLAIR ET FAIT AVEC SOIN",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "Nous visons des résultats clairs et des étapes mesurables, pour que vous sachiez toujours où vous en êtes et où nous allons. C'est pourquoi nous commençons toujours par comprendre votre entreprise, et seulement ensuite nous créons les campagnes.",
@@ -441,7 +441,7 @@ const translations = {
     servicesButton: "Wat Wij Voor U Doen",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "[EERLIJK, DUIDELIJK EN MET ZORG GEDAAN]",
+      titleHighlight1: "EERLIJK, DUIDELIJK EN MET ZORG GEDAAN",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "Wij streven naar duidelijke resultaten en meetbare stappen, zodat u altijd weet waar u staat en waar we naartoe gaan. Daarom beginnen we altijd met het begrijpen van uw bedrijf, en pas daarna maken we de campagnes.",
