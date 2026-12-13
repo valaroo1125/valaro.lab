@@ -130,6 +130,13 @@
   }
 }
 
+/* About heading — tighter mobile sizing so the lines fill the page width */
+@media (max-width: 767px) {
+  h2.about-heading {
+    font-size: clamp(1.5rem, 6.8vw, 1.85rem) !important;
+  }
+}
+
 /* Horizontal scrollers without a visible scrollbar */
 .no-scrollbar {
   scrollbar-width: none;
