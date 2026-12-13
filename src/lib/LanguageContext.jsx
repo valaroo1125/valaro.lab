@@ -11,7 +11,7 @@ const translations = {
     },
     hero: {
       title: "VALARO",
-      subtitle: "Creștem branduri îndrăznețe. De la strategie la execuție, construim campanii care aduc rezultate reale — nu doar impresii.",
+      subtitle: "De la idee la clienți. Te ajutăm cu strategia, reclamele și site-ul, într-un singur loc.",
       cta: "Descoperă serviciile",
     },
     services: {
@@ -50,15 +50,18 @@ const translations = {
     ],
     servicesButton: "CE FACEM PENTRU TINE",
     about: {
-      titleLine1: "LUCRAM CU BRANDURI CARE VOR",
-      titleHighlight1: "SA CREASCA",
-      titleLine2: "SERIOS",
-      titleHighlight2: "SI RAPID",
-      p1a: "Valaro s-a născut dintr-o convingere simplă:",
-      p1Bold: "marketingul bun schimbă complet traiectoria unui business",
-      p1b: "— indiferent de industrie sau dimensiune.",
+      titleLine1: "MARKETING",
+      titleHighlight1: "[ONEST, CLAR ȘI FĂCUT CU GRIJĂ]",
+      titleLine2: "",
+      titleHighlight2: "",
+      p1a: "Ne propunem rezultate clare și pași măsurabili, ca tu să știi mereu unde ești și încotro mergem. De aceea începem mereu prin a înțelege afacerea ta, și abia apoi creăm campaniile.",
+      p1Bold: "",
+      p1b: "",
       p2a: "Aducem o echipă de specialiști în strategie, creație și performance marketing, care lucrează ca un departament intern al tău.",
       p2Bold: "Fără intermediari, fără birocrație.",
+    },
+    certifications: {
+      title: "Certificări și parteneriate",
     },
     contact: {
       title: "HAI SA CRESTEM BRANDUL TAU",
@@ -85,8 +88,8 @@ const translations = {
       back: "Înapoi",
     },
     serviciiPage: {
-      title: "Ce automatizam pentru tine.",
-      subtitle: "Indiferent de tipul afacerii tale, avem automatizarea perfecta.",
+      title: "Cum te putem ajuta.",
+      subtitle: "Spune-ne unde vrei să ajungi, iar noi alegem împreună serviciile potrivite.",
       cta: "Cere ofertă",
       items: [
         "Strategie de brand & poziționare",
@@ -138,7 +141,7 @@ const translations = {
     },
     hero: {
       title: "VALARO",
-      subtitle: "We grow bold brands. From strategy to execution, we build campaigns that deliver real results — not just impressions.",
+      subtitle: "From idea to customers. We help you with strategy, ads and your website, all in one place.",
       cta: "Discover our services",
     },
     services: {
@@ -177,15 +180,18 @@ const translations = {
     ],
     servicesButton: "What We Do For You",
     about: {
-      titleLine1: "WE WORK WITH BRANDS THAT WANT",
-      titleHighlight1: "TO GROW",
-      titleLine2: "SERIOUSLY",
-      titleHighlight2: "AND FAST",
-      p1a: "Valaro was born from a simple belief:",
-      p1Bold: "good marketing completely changes the trajectory of a business",
-      p1b: "— regardless of industry or size.",
+      titleLine1: "MARKETING",
+      titleHighlight1: "[HONEST, CLEAR AND DONE WITH CARE]",
+      titleLine2: "",
+      titleHighlight2: "",
+      p1a: "We aim for clear results and measurable steps, so you always know where you stand and where we are heading. That is why we always start by understanding your business, and only then create the campaigns.",
+      p1Bold: "",
+      p1b: "",
       p2a: "We bring a team of specialists in strategy, creation and performance marketing, working as your internal department.",
       p2Bold: "No middlemen, no bureaucracy.",
+    },
+    certifications: {
+      title: "Certifications and partnerships",
     },
     contact: {
       title: "Let's grow your brand",
@@ -212,8 +218,8 @@ const translations = {
       back: "Back",
     },
     serviciiPage: {
-      title: "What we automate for you.",
-      subtitle: "Regardless of your business type, we have the perfect automation.",
+      title: "How can we help you.",
+      subtitle: "Tell us where you want to go, and together we will choose the right services.",
       cta: "Get a quote",
       items: [
         "Brand strategy & positioning",
@@ -265,7 +271,7 @@ const translations = {
     },
     hero: {
       title: "VALARO",
-      subtitle: "Nous développons des marques audacieuses. De la stratégie à l'exécution, nous construisons des campagnes qui apportent de vrais résultats — pas seulement des impressions.",
+      subtitle: "De l'idée aux clients. Nous vous aidons avec la stratégie, les publicités et le site web, au même endroit.",
       cta: "Découvrir nos services",
     },
     services: {
@@ -304,15 +310,18 @@ const translations = {
     ],
     servicesButton: "Ce Que Nous Faisons Pour Vous",
     about: {
-      titleLine1: "Nous travaillons avec des marques qui veulent",
-      titleHighlight1: "croître",
-      titleLine2: "sérieusement",
-      titleHighlight2: "et rapidement",
-      p1a: "Valaro est né d'une conviction simple :",
-      p1Bold: "le bon marketing change complètement la trajectoire d'une entreprise",
-      p1b: "— quelle que soit l'industrie ou la taille.",
+      titleLine1: "MARKETING",
+      titleHighlight1: "[HONNÊTE, CLAIR ET FAIT AVEC SOIN]",
+      titleLine2: "",
+      titleHighlight2: "",
+      p1a: "Nous visons des résultats clairs et des étapes mesurables, pour que vous sachiez toujours où vous en êtes et où nous allons. C'est pourquoi nous commençons toujours par comprendre votre entreprise, et seulement ensuite nous créons les campagnes.",
+      p1Bold: "",
+      p1b: "",
       p2a: "Nous apportons une équipe de spécialistes en stratégie, création et performance marketing, travaillant comme votre département interne.",
       p2Bold: "Sans intermédiaires, sans bureaucratie.",
+    },
+    certifications: {
+      title: "Certifications et partenariats",
     },
     contact: {
       title: "Faisons grandir votre marque",
@@ -339,8 +348,8 @@ const translations = {
       back: "Retour",
     },
     serviciiPage: {
-      title: "Ce que nous automatisons pour vous.",
-      subtitle: "Quel que soit votre type d'entreprise, nous avons l'automatisation parfaite.",
+      title: "Comment pouvons-nous vous aider.",
+      subtitle: "Dites-nous où vous voulez aller, et ensemble nous choisirons les services adaptés.",
       cta: "Demander un devis",
       items: [
         "Stratégie de marque & positionnement",
@@ -392,7 +401,7 @@ const translations = {
     },
     hero: {
       title: "VALARO",
-      subtitle: "Wij laten gedurfde merken groeien. Van strategie tot uitvoering bouwen wij campagnes die echte resultaten opleveren — niet alleen impressies.",
+      subtitle: "Van idee tot klanten. Wij helpen u met strategie, advertenties en uw website, op één plek.",
       cta: "Ontdek onze diensten",
     },
     services: {
@@ -431,15 +440,18 @@ const translations = {
     ],
     servicesButton: "Wat Wij Voor U Doen",
     about: {
-      titleLine1: "We werken met merken die willen",
-      titleHighlight1: "serieus groeien",
+      titleLine1: "MARKETING",
+      titleHighlight1: "[EERLIJK, DUIDELIJK EN MET ZORG GEDAAN]",
       titleLine2: "",
-      titleHighlight2: "en snel",
-      p1a: "Valaro is geboren uit een simpele overtuiging:",
-      p1Bold: "goede marketing verandert volledig de koers van een bedrijf",
-      p1b: "— ongeacht industrie of omvang.",
+      titleHighlight2: "",
+      p1a: "Wij streven naar duidelijke resultaten en meetbare stappen, zodat u altijd weet waar u staat en waar we naartoe gaan. Daarom beginnen we altijd met het begrijpen van uw bedrijf, en pas daarna maken we de campagnes.",
+      p1Bold: "",
+      p1b: "",
       p2a: "We brengen een team van specialisten in strategie, creatie en performance marketing, werkend als uw interne afdeling.",
       p2Bold: "Geen tussenpersonen, geen bureaucratie.",
+    },
+    certifications: {
+      title: "Certificeringen en partnerschappen",
     },
     contact: {
       title: "Laten we uw merk laten groeien",
@@ -466,8 +478,8 @@ const translations = {
       back: "Terug",
     },
     serviciiPage: {
-      title: "Wat wij voor u automatiseren.",
-      subtitle: "Ongeacht uw type bedrijf, wij hebben de perfecte automatisering.",
+      title: "Hoe kunnen we u helpen.",
+      subtitle: "Vertel ons waar u naartoe wilt, en samen kiezen we de juiste diensten.",
       cta: "Offerte aanvragen",
       items: [
         "Merkstrategie & positionering",
