@@ -30,8 +30,13 @@ export default function Services() {
 
       {/* Header: Image + Title */}
       <div className="px-8 md:px-14 pb-16 flex flex-col md:flex-row gap-10 md:gap-16 items-center max-w-6xl mx-auto">
-        <div className="w-full md:w-1/2 flex justify-center">
-          <img src={ILLUSTRATION_URL} alt="" className="w-full max-w-md object-contain" />
+        <div className="w-full md:w-1/2 flex justify-center" style={{ background: "#050505" }}>
+          <img
+            src={ILLUSTRATION_URL}
+            alt=""
+            className="w-full max-w-md object-contain"
+            style={{ mixBlendMode: "screen" }}
+          />
         </div>
         <div className="w-full md:w-1/2">
           <h1
