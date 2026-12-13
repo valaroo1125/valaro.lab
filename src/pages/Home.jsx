@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ChevronDown } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import ServiceGrid from "@/components/services/ServiceGrid";
+import CertificationsSection from "@/components/certifications/CertificationsSection";
 import { useLanguage } from "@/lib/LanguageContext";
 import Footer from "@/components/Footer";
 
@@ -79,6 +80,8 @@ export default function Home() {
         
         <ServiceGrid />
       </section>
+
+      <CertificationsSection />
 
       {/* ── ABOUT SECTION ── */}
       <section
