@@ -1,15 +1,24 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useLanguage } from "@/lib/LanguageContext";
 import SocialButtons from "@/components/SocialButtons";
 const WORDMARK_IMAGE = "https://media.base44.com/images/public/6a341209f510fd74c1fecf1f/01527db8d_Screenshot2026-11-01at182638.png";
 
 export default function Footer() {
   const { t } = useLanguage();
+  const navigate = useNavigate();
   const f = t.footer;
 
   const scrollToAbout = () => {
-    document.getElementById("about-section")?.scrollIntoView({ behavior: "smooth" });
+    const section = document.getElementById("about-section");
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    } else {
+      navigate("/");
+      setTimeout(() => {
+        document.getElementById("about-section")?.scrollIntoView({ behavior: "smooth" });
+      }, 600);
+    }
   };
 
   return (
@@ -60,6 +69,18 @@ export default function Footer() {
                 
                 {t.nav.contact}
               </Link>
+
+              {/* Phone — opens a WhatsApp chat with the number prefilled */}
+              <a
+                href="https://wa.me/40729331789?text=Bun%C4%83%2C%20a%C8%99%20vrea%20s%C4%83%20discut%20despre%20un%20proiect."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/40 hover:text-white text-[15px] lg:text-[20px] transition-colors duration-300"
+                style={{ fontFamily: "'Inter', sans-serif" }}>
+                
+                +40 729 331 789
+              </a>
+
               <div className="mt-7">
                 <SocialButtons />
               </div>
@@ -81,18 +102,27 @@ export default function Footer() {
             {f.copyright}
           </p>
           <div className="flex items-center gap-6">
-            <span
-              className="text-white/20 text-[12px] cursor-pointer hover:text-white/40 transition-colors"
+            <button
+              onClick={() => window.dispatchEvent(new CustomEvent("valaro:cookie-settings"))}
+              className="text-white/20 text-[12px] hover:text-white/40 transition-colors"
+              style={{ fontFamily: "'Inter', sans-serif" }}>
+              
+              {f.cookies}
+            </button>
+            <Link
+              to="/politica-de-confidentialitate"
+              className="text-white/20 text-[12px] hover:text-white/40 transition-colors"
               style={{ fontFamily: "'Inter', sans-serif" }}>
               
               {f.privacy}
-            </span>
-            <span
-              className="text-white/20 text-[12px] cursor-pointer hover:text-white/40 transition-colors"
+            </Link>
+            <Link
+              to="/termeni-si-conditii"
+              className="text-white/20 text-[12px] hover:text-white/40 transition-colors"
               style={{ fontFamily: "'Inter', sans-serif" }}>
               
               {f.terms}
-            </span>
+            </Link>
           </div>
         </div>
       </footer>
