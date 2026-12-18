@@ -59,7 +59,7 @@ export default function Services() {
         {s.items.map((item, i) => (
           <div
             key={i}
-            className="py-5 border-b border-white/10 flex items-center justify-between cursor-pointer"
+            className="py-5 flex items-center justify-between cursor-pointer"
             onClick={() => setActiveIndex(i)}
             onMouseEnter={() => setActiveIndex(i)}
           >
