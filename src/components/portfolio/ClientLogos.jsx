@@ -1,6 +1,5 @@
 import React from "react";
-import useHorizontalAutoScroll from "@/hooks/useHorizontalAutoScroll";
-import ScrollProgressLine from "@/components/ScrollProgressLine";
+import ScrollProgressLine, { useHorizontalAutoScroll } from "@/components/ScrollProgressLine";
 
 const FILES = "https://base44.app/api/apps/6a341209f510fd74c1fecf1f/files/mp/public/6a341209f510fd74c1fecf1f";
 
