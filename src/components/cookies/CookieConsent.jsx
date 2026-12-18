@@ -1,8 +1,8 @@
-import React, { useState, useCallback } from "react";
+import React, { useState, useCallback, useEffect } from "react";
 import CookieBanner from "@/components/cookies/CookieBanner";
 import CookieSettingsModal from "@/components/cookies/CookieSettingsModal";
 
-const STORAGE_KEY = "valaro_cookie_consent_v2";
+const STORAGE_KEY = "valaro_cookie_consent_v3";
 
 function readStoredConsent() {
   try {
@@ -15,10 +15,42 @@ function readStoredConsent() {
   }
 }
 
+// Google Consent Mode v2 — tells the scripts on the page what the visitor allowed
+function pushConsentSignal(analyticsGranted) {
+  window.dataLayer = window.dataLayer || [];
+  const gtag =
+    window.gtag ||
+    function () {
+      window.dataLayer.push(arguments);
+    };
+  const value = analyticsGranted ? "granted" : "denied";
+  gtag("consent", "update", {
+    analytics_storage: value,
+    ad_storage: value,
+    ad_user_data: value,
+    ad_personalization: value,
+  });
+}
+
 export default function CookieConsent() {
   const [consent, setConsent] = useState(readStoredConsent);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [analytics, setAnalytics] = useState(consent ? consent.analytics : false);
+
+  // dataLayer is empty on every page load, so a saved choice is reported again
+  useEffect(() => {
+    if (consent) pushConsentSignal(consent.analytics);
+  }, [consent]);
+
+  // Any "Cookie settings" control in the app reopens the panel
+  useEffect(() => {
+    const open = () => {
+      setAnalytics(consent ? consent.analytics : false);
+      setSettingsOpen(true);
+    };
+    window.addEventListener("valaro:cookie-settings", open);
+    return () => window.removeEventListener("valaro:cookie-settings", open);
+  }, [consent]);
 
   const save = useCallback((analyticsValue) => {
     const next = {
