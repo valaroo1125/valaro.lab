@@ -2,9 +2,8 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import PortfolioNav from "@/components/portfolio/PortfolioNav";
 import ProjectCard from "@/components/portfolio/ProjectCard";
-import ScrollProgressLine from "@/components/ScrollProgressLine";
+import ScrollProgressLine, { useHorizontalAutoScroll } from "@/components/ScrollProgressLine";
 import Footer from "@/components/Footer";
-import useHorizontalAutoScroll from "@/hooks/useHorizontalAutoScroll";
 import { useLanguage } from "@/lib/LanguageContext";
 import { getProjects } from "@/data/portfolioProjects";
 
