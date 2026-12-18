@@ -51,7 +51,7 @@ const translations = {
     servicesButton: "CE FACEM PENTRU TINE",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "ONEST, CLAR ȘI FĂCUT CU GRIJĂ",
+      titleHighlight1: "[ONEST, CLAR ȘI FĂCUT CU GRIJĂ]",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "Ne propunem rezultate clare și pași măsurabili, ca tu să știi mereu unde ești și încotro mergem. De aceea începem mereu prin a înțelege afacerea ta, și abia apoi creăm campaniile.",
@@ -86,6 +86,9 @@ const translations = {
       comingSoon: "În curând",
       comingDesc: "Lucrăm la ceva excepțional. Revino în curând pentru a descoperi proiectele noastre.",
       back: "Înapoi",
+      navWebsites: "Website-uri",
+      navResults: "Rezultate",
+      navExamples: "Exemple",
     },
     serviciiPage: {
       title: "Cum te putem ajuta.",
@@ -110,6 +113,7 @@ const translations = {
       copyright: "© 2026 Valaro. Toate drepturile rezervate.",
       privacy: "Politică de confidențialitate",
       terms: "Termeni și condiții",
+      cookies: "Setări cookie-uri",
     },
     cookies: {
       banner1: "Folosim cookie-uri pentru a-ți îmbunătăți experiența. Detalii în ",
@@ -181,7 +185,7 @@ const translations = {
     servicesButton: "What We Do For You",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "HONEST, CLEAR AND DONE WITH CARE",
+      titleHighlight1: "[HONEST, CLEAR AND DONE WITH CARE]",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "We aim for clear results and measurable steps, so you always know where you stand and where we are heading. That is why we always start by understanding your business, and only then create the campaigns.",
@@ -216,6 +220,9 @@ const translations = {
       comingSoon: "Coming Soon",
       comingDesc: "We're working on something exceptional. Come back soon to discover our projects.",
       back: "Back",
+      navWebsites: "Websites",
+      navResults: "Results",
+      navExamples: "Examples",
     },
     serviciiPage: {
       title: "How can we help you.",
@@ -240,6 +247,7 @@ const translations = {
       copyright: "© 2026 Valaro. All rights reserved.",
       privacy: "Privacy Policy",
       terms: "Terms & Conditions",
+      cookies: "Cookie settings",
     },
     cookies: {
       banner1: "We use cookies to improve your experience. See our ",
@@ -311,7 +319,7 @@ const translations = {
     servicesButton: "Ce Que Nous Faisons Pour Vous",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "HONNÊTE, CLAIR ET FAIT AVEC SOIN",
+      titleHighlight1: "[HONNÊTE, CLAIR ET FAIT AVEC SOIN]",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "Nous visons des résultats clairs et des étapes mesurables, pour que vous sachiez toujours où vous en êtes et où nous allons. C'est pourquoi nous commençons toujours par comprendre votre entreprise, et seulement ensuite nous créons les campagnes.",
@@ -346,6 +354,9 @@ const translations = {
       comingSoon: "Bientôt disponible",
       comingDesc: "Nous travaillons sur quelque chose d'exceptionnel. Revenez bientôt pour découvrir nos projets.",
       back: "Retour",
+      navWebsites: "Sites web",
+      navResults: "Résultats",
+      navExamples: "Exemples",
     },
     serviciiPage: {
       title: "Comment pouvons-nous vous aider.",
@@ -370,6 +381,7 @@ const translations = {
       copyright: "© 2026 Valaro. Tous droits réservés.",
       privacy: "Politique de confidentialité",
       terms: "Conditions générales",
+      cookies: "Paramètres des cookies",
     },
     cookies: {
       banner1: "Nous utilisons des cookies pour améliorer votre expérience. Voir notre ",
@@ -441,7 +453,7 @@ const translations = {
     servicesButton: "Wat Wij Voor U Doen",
     about: {
       titleLine1: "MARKETING",
-      titleHighlight1: "EERLIJK, DUIDELIJK EN MET ZORG GEDAAN",
+      titleHighlight1: "[EERLIJK, DUIDELIJK EN MET ZORG GEDAAN]",
       titleLine2: "",
       titleHighlight2: "",
       p1a: "Wij streven naar duidelijke resultaten en meetbare stappen, zodat u altijd weet waar u staat en waar we naartoe gaan. Daarom beginnen we altijd met het begrijpen van uw bedrijf, en pas daarna maken we de campagnes.",
@@ -476,6 +488,9 @@ const translations = {
       comingSoon: "Binnenkort beschikbaar",
       comingDesc: "We werken aan iets uitzonderlijks. Kom snel terug om onze projecten te ontdekken.",
       back: "Terug",
+      navWebsites: "Websites",
+      navResults: "Resultaten",
+      navExamples: "Voorbeelden",
     },
     serviciiPage: {
       title: "Hoe kunnen we u helpen.",
@@ -500,6 +515,7 @@ const translations = {
       copyright: "© 2026 Valaro. Alle rechten voorbehouden.",
       privacy: "Privacybeleid",
       terms: "Algemene voorwaarden",
+      cookies: "Cookie-instellingen",
     },
     cookies: {
       banner1: "We gebruiken cookies om uw ervaring te verbeteren. Zie ons ",
