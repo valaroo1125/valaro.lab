@@ -9,7 +9,7 @@ export default function CookieBanner({ onAcceptAll, onRejectAll, onOpenSettings 
 
   return (
     <div
-      className="fixed bottom-0 left-0 right-0 z-[70] shadow-2xl"
+      className="fixed bottom-0 left-0 right-0 z-[9999] shadow-2xl"
       style={{ background: "#ffffff" }}
       role="dialog"
       aria-label="Cookie consent"
@@ -35,14 +35,14 @@ export default function CookieBanner({ onAcceptAll, onRejectAll, onOpenSettings 
           </button>
           <button
             onClick={onRejectAll}
-            className="flex-1 md:flex-none px-3.5 md:px-5 py-2 rounded text-[11px] md:text-[12px] font-semibold text-white transition-opacity hover:opacity-90 whitespace-nowrap"
+            className="flex-1 md:flex-none px-3.5 md:px-5 py-2 rounded-none text-[11px] md:text-[12px] font-semibold text-white transition-opacity hover:opacity-90 whitespace-nowrap"
             style={{ background: ACCENT, fontFamily: "'Inter', sans-serif" }}
           >
             {c.rejectAll}
           </button>
           <button
             onClick={onAcceptAll}
-            className="flex-1 md:flex-none px-3.5 md:px-5 py-2 rounded text-[11px] md:text-[12px] font-semibold text-white transition-opacity hover:opacity-90 whitespace-nowrap"
+            className="flex-1 md:flex-none px-3.5 md:px-5 py-2 rounded-none text-[11px] md:text-[12px] font-semibold text-white transition-opacity hover:opacity-90 whitespace-nowrap"
             style={{ background: ACCENT, fontFamily: "'Inter', sans-serif" }}
           >
             {c.acceptAll}
